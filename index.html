@@ -10,6 +10,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+#dsr-mobility {display:block!important;position:relative!important;z-index:5;width:100%;max-width:100%;overflow:hidden;background:#fff!important;color:#171717!important;padding:14px 0;box-sizing:border-box;border-bottom:1px solid #ddd;}
+#dsr-mobility .dsr-track {display:flex;width:max-content;animation:dsr-slide 24s linear infinite;}
+#dsr-mobility .dsr-message {flex:none;white-space:nowrap;padding:0 40px;font:700 16px/1.5 Arial,sans-serif;color:#171717!important;}
+#dsr-mobility strong {color:#16803c!important;}
+@keyframes dsr-slide {to {transform:translateX(-50%);}}
+#dsr-mobility:hover .dsr-track {animation-play-state:paused;}
+@media(max-width:600px){#dsr-mobility .dsr-message{font-size:14px;padding:0 24px;}}
+@media(prefers-reduced-motion:reduce){#dsr-mobility .dsr-track{animation:none;width:100%;}#dsr-mobility .dsr-message{white-space:normal;text-align:center;flex:1;}#dsr-mobility [aria-hidden=true]{display:none;}}
+</style>
 </head>
 
 
@@ -36,97 +46,12 @@
 
 
 
-<style>
-.mobility-banner {
-    width: 100%;
-    background: #ffffff;
-    color: #161616;
-    overflow: hidden;
-    padding: 14px 0;
-    border-bottom: 1px solid #e5e5e5;
-    font-family: Arial, sans-serif;
-    box-sizing: border-box;
-}
 
-.mobility-track {
-    display: flex;
-    width: max-content;
-    animation: mobility-scroll 20s linear infinite;
-}
-
-.mobility-message {
-    white-space: nowrap;
-    padding-right: 80px;
-    font-size: 16px;
-    font-weight: 600;
-}
-
-.mobility-price {
-    color: #16803c;
-    font-weight: 800;
-}
-
-.mobility-banner:hover .mobility-track {
-    animation-play-state: paused;
-}
-
-@keyframes mobility-scroll {
-    from { transform: translateX(0); }
-    to { transform: translateX(-50%); }
-}
-
-@media (max-width: 600px) {
-    .mobility-message {
-        font-size: 13px;
-        padding-right: 40px;
-    }
-
-    .mobility-banner {
-        padding: 12px 0;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .mobility-track {
-        animation: none;
-        width: 100%;
-    }
-
-    .mobility-message {
-        white-space: normal;
-        padding: 0 15px;
-        text-align: center;
-    }
-
-    .mobility-message[aria-hidden="true"] {
-        display: none;
-    }
-}
-</style>
-
-<div class="mobility-banner">
-    <div class="mobility-track">
-        <div class="mobility-message">
-            ♿ We now accept Total Mobility Cards!
-            &nbsp; — &nbsp; $21.50 per ride
-            <span class="mobility-price">
-                (Rider pays only $7.50)
-            </span>
-        </div>
-
-        <div class="mobility-message" aria-hidden="true">
-            ♿ We now accept Total Mobility Cards!
-            &nbsp; — &nbsp; $21.50 per ride
-            <span class="mobility-price">
-                (Rider pays only $7.50)
-            </span>
-        </div>
-    </div>
-</div>
 
   
 
   <main id="top">
+<div id="dsr-mobility" role="region" aria-label="Total Mobility announcement"><div class="dsr-track"><div class="dsr-message">♿ We now accept Total Mobility Cards! &nbsp;—&nbsp; $21.50 <strong>(Rider pays $7.50)</strong></div><div class="dsr-message" aria-hidden="true">♿ We now accept Total Mobility Cards! &nbsp;—&nbsp; $21.50 <strong>(Rider pays $7.50)</strong></div><div class="dsr-message" aria-hidden="true">♿ We now accept Total Mobility Cards! &nbsp;—&nbsp; $21.50 <strong>(Rider pays $7.50)</strong></div><div class="dsr-message" aria-hidden="true">♿ We now accept Total Mobility Cards! &nbsp;—&nbsp; $21.50 <strong>(Rider pays $7.50)</strong></div><div class="dsr-message" aria-hidden="true">♿ We now accept Total Mobility Cards! &nbsp;—&nbsp; $21.50 <strong>(Rider pays $7.50)</strong></div><div class="dsr-message" aria-hidden="true">♿ We now accept Total Mobility Cards! &nbsp;—&nbsp; $21.50 <strong>(Rider pays $7.50)</strong></div></div></div>
 
     <!-- HERO -->
     <section class="hero">

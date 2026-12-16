@@ -12,6 +12,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 
+
+
+
+  
 <body>
 
   <div id="google_translate_element" class="translate-widget" aria-label="Translate this page"></div>
@@ -29,6 +33,98 @@
     </nav>
   </header>
 
+
+
+
+<style>
+.mobility-banner {
+    width: 100%;
+    background: #ffffff;
+    color: #161616;
+    overflow: hidden;
+    padding: 14px 0;
+    border-bottom: 1px solid #e5e5e5;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.mobility-track {
+    display: flex;
+    width: max-content;
+    animation: mobility-scroll 20s linear infinite;
+}
+
+.mobility-message {
+    white-space: nowrap;
+    padding-right: 80px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.mobility-price {
+    color: #16803c;
+    font-weight: 800;
+}
+
+.mobility-banner:hover .mobility-track {
+    animation-play-state: paused;
+}
+
+@keyframes mobility-scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+@media (max-width: 600px) {
+    .mobility-message {
+        font-size: 13px;
+        padding-right: 40px;
+    }
+
+    .mobility-banner {
+        padding: 12px 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mobility-track {
+        animation: none;
+        width: 100%;
+    }
+
+    .mobility-message {
+        white-space: normal;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .mobility-message[aria-hidden="true"] {
+        display: none;
+    }
+}
+</style>
+
+<div class="mobility-banner">
+    <div class="mobility-track">
+        <div class="mobility-message">
+            ♿ We now accept Total Mobility Cards!
+            &nbsp; — &nbsp; $21.50 per ride
+            <span class="mobility-price">
+                (Rider pays only $7.50)
+            </span>
+        </div>
+
+        <div class="mobility-message" aria-hidden="true">
+            ♿ We now accept Total Mobility Cards!
+            &nbsp; — &nbsp; $21.50 per ride
+            <span class="mobility-price">
+                (Rider pays only $7.50)
+            </span>
+        </div>
+    </div>
+</div>
+
+  
 
   <main id="top">
 

@@ -11,14 +11,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-#dsr-mobility {display:block!important;position:relative!important;z-index:5;width:100%;max-width:100%;overflow:hidden;background:#fff!important;color:#171717!important;padding:14px 0;box-sizing:border-box;border-bottom:1px solid #ddd;}
-#dsr-mobility .dsr-track {display:flex;width:max-content;animation:dsr-slide 24s linear infinite;}
-#dsr-mobility .dsr-message {flex:none;white-space:nowrap;padding:0 40px;font:700 16px/1.5 Arial,sans-serif;color:#171717!important;}
-#dsr-mobility strong {color:#16803c!important;}
-@keyframes dsr-slide {to {transform:translateX(-50%);}}
-#dsr-mobility:hover .dsr-track {animation-play-state:paused;}
-@media(max-width:600px){#dsr-mobility .dsr-message{font-size:14px;padding:0 24px;}}
-@media(prefers-reduced-motion:reduce){#dsr-mobility .dsr-track{animation:none;width:100%;}#dsr-mobility .dsr-message{white-space:normal;text-align:center;flex:1;}#dsr-mobility [aria-hidden=true]{display:none;}}
+#tm-notice {position:relative;z-index:5;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 20px;background:#fff;color:#152015;padding:18px 16px;border-bottom:4px solid #8bd329;text-align:center;font:700 16px/1.5 'Open Sans',sans-serif;box-sizing:border-box;}
+#tm-notice strong {color:#21651c;font-size:20px;}
+#tm-notice a,#total-mobility .tm-button {display:inline-block;background:#a3e635;color:#101810;padding:10px 20px;border-radius:7px;text-decoration:none;font-weight:800;}
+#total-mobility {scroll-margin-top:120px;background:#101710;color:#fff;padding:64px 20px;font-family:'Open Sans',sans-serif;}
+#total-mobility .tm-inner {max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;}
+#total-mobility h2 {font-size:clamp(28px,4vw,44px);line-height:1.15;margin:12px 0;color:white;}
+#total-mobility p {color:#e2e8df;line-height:1.65;margin:12px 0;}
+#total-mobility .tm-kicker {color:#a3e635;font-weight:800;letter-spacing:1px;}
+#total-mobility .tm-prices {display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0;}
+#total-mobility .tm-price {border:1px solid #56624e;border-radius:12px;padding:18px;}
+#total-mobility .tm-price strong {display:block;font-size:clamp(26px,4vw,42px);line-height:1.2;}
+#total-mobility .tm-rider {background:#a3e635;color:#101810;}
+#total-mobility img {display:block;width:100%;height:auto;border-radius:12px;}
+#total-mobility .tm-details {padding:0;list-style:none;margin:20px 0;}
+#total-mobility .tm-details li {padding:12px 0;border-bottom:1px solid #394536;line-height:1.5;}
+html {scroll-behavior:smooth;}
+@media(max-width:700px){#tm-notice {gap:6px;padding:12px;}#tm-notice strong {font-size:18px;}#total-mobility {padding:40px 16px;}#total-mobility .tm-inner {grid-template-columns:1fr;gap:24px;}#total-mobility .tm-price {padding:12px;}}
+@media(prefers-reduced-motion:reduce){html {scroll-behavior:auto;}}
 </style>
 </head>
 
@@ -46,12 +56,13 @@
 
 
 
-
-
-  <br><br><br><br>
-
-  <main id="top">
-<div id="dsr-mobility" role="region" aria-label="Total Mobility announcement"><div class="dsr-track"><div class="dsr-message">♿ We now accept Total Mobility Cards! &nbsp;—&nbsp; $21.50 <strong>(Rider pays $7.50)</strong></div><div class="dsr-message" aria-hidden="true">♿ We now accept Total Mobility Cards! &nbsp;—&nbsp; $21.50 <strong>(Rider pays $7.50)</strong></div><div class="dsr-message" aria-hidden="true">♿ We now accept Total Mobility Cards! &nbsp;—&nbsp; $21.50 <strong>(Rider pays $7.50)</strong></div><div class="dsr-message" aria-hidden="true">♿ We now accept Total Mobility Cards! &nbsp;—&nbsp; $21.50 <strong>(Rider pays $7.50)</strong></div><div class="dsr-message" aria-hidden="true">♿ We now accept Total Mobility Cards! &nbsp;—&nbsp; $21.50 <strong>(Rider pays $7.50)</strong></div><div class="dsr-message" aria-hidden="true">♿ We now accept Total Mobility Cards! &nbsp;—&nbsp; $21.50 <strong>(Rider pays $7.50)</strong></div></div></div>
+<main id="top">
+<aside id="tm-notice" aria-label="Total Mobility announcement">
+  <span>We now accept Total Mobility Cards!</span>
+  <strong>Rider pays just $7.50</strong>
+  <span>Within Invercargill’s 50km/h zone</span>
+  <a href="#total-mobility">Read more ↓</a>
+</aside>
 
     <!-- HERO -->
     <section class="hero">
@@ -602,7 +613,29 @@
       </div>
     </section>
 
-  </main>
+  <section id="total-mobility" aria-labelledby="tm-title">
+  <div class="tm-inner">
+    <div>
+      <span class="tm-kicker">TOTAL MOBILITY • INVERCARGILL</span>
+      <h2 id="tm-title">Making local travel more affordable.</h2>
+      <p>Deep South Rides now accepts Total Mobility Cards.</p>
+      <div class="tm-prices">
+        <div class="tm-price">Full fare<strong>$21.50</strong></div>
+        <div class="tm-price tm-rider">Rider pays<strong>$7.50</strong></div>
+      </div>
+      <ul class="tm-details">
+        <li><strong>Coverage:</strong> Within Invercargill’s 50km/h speed zone.</li>
+        <li><strong>Outside this zone:</strong> Additional $3 per kilometre.</li>
+        <li><strong>Payment:</strong> PayWave, cash or via our website.</li>
+      </ul>
+      <p>Let us know you have a Total Mobility Card when requesting your ride.</p>
+      <a class="tm-button" href="#book">Book a ride →</a>
+      <p>Enquiries: <a style="color:#a3e635" href="sms:02885332885">0288 5332 885</a></p>
+    </div>
+    <img src="images/total-mobility.webp" alt="Deep South Rides Total Mobility promotion" loading="lazy" width="1080" height="1154">
+  </div>
+</section>
+</main>
 
 
   <!-- FOOTER -->
